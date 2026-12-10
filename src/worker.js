@@ -134,6 +134,10 @@ export default {
     const { pathname } = new URL(request.url);
     const stub = env.PICKER.get(env.PICKER.idFromName("main"));
 
+    // Reports whether secrets are visible to the running Worker (booleans only, never values).
+    if (request.method === "GET" && pathname === "/api/health")
+      return json({ ok: true, adminConfigured: !!(env.ADMIN_USER && env.ADMIN_PASSWORD) });
+
     if (request.method === "GET" && pathname === "/api/people") return stub.people();
 
     if (request.method === "POST" && pathname === "/api/draw") {
