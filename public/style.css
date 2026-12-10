@@ -28,7 +28,6 @@ button:disabled{opacity:.55;cursor:not-allowed}
 a{color:#ffd166}
 .list{list-style:none;margin:.6rem 0 0;padding:0;max-height:260px;overflow:auto}
 .list li{padding:.45rem .2rem;border-bottom:1px solid rgba(255,255,255,.18)}
-.list li::before{content:"✅ "}
 .count{text-align:center;font-weight:700;margin:.2rem 0 0}
 details{margin-top:1.2rem;border-top:1px solid rgba(255,255,255,.25);padding-top:.8rem}
 summary{cursor:pointer;font-weight:600}

@@ -21,7 +21,7 @@ async function loadRows() {
   if (!res.ok) throw new Error(data.error || "Failed to load.");
   $("rows").replaceChildren(...data.map(r => {
     const tr = document.createElement("tr");
-    for (const t of [r.giver, r.receiver, r.revealed ? "✅" : "—"]) {
+    for (const t of [r.giver, r.receiver, r.revealed ? "Yes" : "No"]) {
       const td = document.createElement("td"); td.textContent = t; tr.append(td);
     }
     return tr;
