@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1rem;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;
+  background:linear-gradient(160deg,#0b3d2e,#a4161a)}
+.card{width:min(100%,420px);padding:2rem 1.6rem;border-radius:18px;text-align:left;
+  background:rgba(255,255,255,.13);backdrop-filter:blur(8px);box-shadow:0 10px 36px rgba(0,0,0,.38)}
+.emoji{font-size:2.4rem;text-align:center}
+h1{margin:.3rem 0 .2rem;font-size:1.55rem;text-align:center}
+.sub{margin:0 0 1.2rem;text-align:center;opacity:.85;font-size:.95rem}
+label{display:block;margin:.9rem 0 .35rem;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+select,input{width:100%;padding:.8rem;border-radius:10px;border:2px solid transparent;font-size:1rem;
+  background:#fff;color:#222}
+select:focus,input:focus{outline:none;border-color:#ffd166}
+.hint{margin:.4rem 0 0;font-size:.8rem;opacity:.85;min-height:1.1em}
+button{width:100%;margin-top:1.2rem;padding:.9rem;border:0;border-radius:10px;font-size:1rem;font-weight:700;
+  background:#ffd166;color:#3a2a00;cursor:pointer;transition:background .15s,transform .05s}
+button:hover:not(:disabled){background:#ffe08a}
+button:active:not(:disabled){transform:scale(.99)}
+button:disabled{opacity:.55;cursor:not-allowed}
+#result{margin-top:1.2rem;text-align:center;min-height:1px}
+#result .label{font-size:.85rem;opacity:.85}
+#result .name{margin-top:.2rem;font-size:1.7rem;font-weight:800;animation:pop .4s ease-out}
+#result .note{margin-top:.5rem;font-size:.85rem;opacity:.85}
+#result.error{background:rgba(0,0,0,.28);border-radius:10px;padding:.7rem;font-weight:600}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+
+.links{margin:1.4rem 0 0;text-align:center;font-size:.85rem}
+a{color:#ffd166}
+.list{list-style:none;margin:.6rem 0 0;padding:0;max-height:260px;overflow:auto}
+.list li{padding:.45rem .2rem;border-bottom:1px solid rgba(255,255,255,.18)}
+.list li::before{content:"✅ "}
+.count{text-align:center;font-weight:700;margin:.2rem 0 0}
+details{margin-top:1.2rem;border-top:1px solid rgba(255,255,255,.25);padding-top:.8rem}
+summary{cursor:pointer;font-weight:600}

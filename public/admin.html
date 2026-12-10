@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Christmas Friend Picker</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .card.wide{width:min(100%,640px)}
+  table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.9rem}
+  th,td{padding:.5rem .6rem;text-align:left;border-bottom:1px solid rgba(255,255,255,.2)}
+  th{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;opacity:.8}
+  .actions{display:flex;gap:.6rem}
+  .actions button{margin-top:1rem}
+  .secondary{background:rgba(255,255,255,.2);color:#fff}
+  .secondary:hover:not(:disabled){background:rgba(255,255,255,.3)}
+  .danger{background:#ff6b6b;color:#fff}
+  .danger:hover:not(:disabled){background:#ff8787}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="card" id="card">
+  <h1>🔒 Admin</h1>
+  <p class="sub">Sign in to view and export the full list.</p>
+
+  <form id="login" novalidate>
+    <label for="user">Username</label>
+    <input id="user" autocomplete="username" required>
+    <label for="pass">Password</label>
+    <input id="pass" type="password" autocomplete="current-password" required>
+    <button type="submit">Sign in</button>
+  </form>
+
+  <section id="panel" hidden>
+    <div class="actions">
+      <button id="csv" type="button">Download CSV</button>
+      <button id="logout" type="button" class="secondary">Sign out</button>
+    </div>
+    <table>
+      <thead><tr><th>Giver</th><th>Receiver</th><th>Revealed</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="actions">
+      <button id="reset" type="button" class="danger">Clear all data (reset)…</button>
+    </div>
+  </section>
+
+  <div id="result" role="status" aria-live="polite"></div>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

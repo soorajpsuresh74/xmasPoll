@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Friend Picker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <div class="emoji" aria-hidden="true">🎄🎅🎁</div>
+  <h1>Christmas Friend Picker</h1>
+  <p class="sub">Choose your name to find out who you're gifting.</p>
+
+  <form id="form" novalidate>
+    <label for="name">Your name</label>
+    <select id="name" required><option value="">Loading…</option></select>
+
+    <label for="pin" id="pinLabel">Choose a PIN</label>
+    <input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="4–8 digits">
+    <p class="hint" id="pinHint">Set a 4–8 digit PIN. Remember it; it protects your result from others.</p>
+
+    <button id="go" type="submit" disabled>Reveal my Christmas friend</button>
+  </form>
+
+  <div id="result" role="status" aria-live="polite"></div>
+  <p class="links"><a href="participated.html">Already drew? See who has participated / view your result again →</a></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

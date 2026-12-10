@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Participated · Christmas Friend Picker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <div class="emoji" aria-hidden="true">✅</div>
+  <h1>Already Participated</h1>
+  <p class="count" id="count">Loading…</p>
+  <ul class="list" id="list"></ul>
+
+  <details>
+    <summary>View my result again</summary>
+    <form id="form" novalidate>
+      <label for="name">Your name</label>
+      <select id="name"><option value="">Select your name</option></select>
+      <label for="pin">Your PIN</label>
+      <input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="4–8 digits">
+      <button id="go" type="submit" disabled>Show my Christmas friend</button>
+    </form>
+    <div id="result" role="status" aria-live="polite"></div>
+  </details>
+
+  <p class="links"><a href="index.html">← Back to the picker</a></p>
+</main>
+<script src="participated.js"></script>
+</body>
+</html>
